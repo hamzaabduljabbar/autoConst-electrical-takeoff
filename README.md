@@ -89,4 +89,4 @@ python scripts/viewer.py     set.pdf --out outputs/job
 
 AutoConst Source Available License - free to use and modify for your own work, not for resale. See `LICENSE`.
 
-Built by Hamza Jabbar - [hamzajabbar.online](https://hamzajabbar.online)
+Built by Hamza Jabbar - [thehamzajabbar.com](https://thehamzajabbar.com)
